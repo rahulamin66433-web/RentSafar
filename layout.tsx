@@ -15,14 +15,11 @@ const manrope = Manrope({
   display: "swap",
 });
 
-// export const metadata: Metadata = {
-//   metadataBase: new URL(SITE.url),
-//   title: "Rent Safar | Car & Bike Rental in Guwahati",
-//   description: "Affordable self-drive car and bike rentals in Guwahati.",
-//   verification: {
-//     google: "MauKbi0K8dULir4GR9ukjJ5OtbnjyAyysBOgURIIkhs",
-//   },
-// };
+export const metadata: Metadata = {
+  metadataBase: new URL(SITE.url),
+  title: "Rent Safar | Car & Bike Rental in Guwahati",
+  description: "Affordable self-drive car and bike rentals in Guwahati.",
+};
 
 export const viewport: Viewport = { themeColor: "#0b1f3a" };
 export const revalidate = 60;
@@ -55,11 +52,6 @@ export default async function RootLayout({
     </html>
   );
 }
-
-
-
-
-
 
 // import type { Metadata, Viewport } from "next";
 // import { Manrope } from "next/font/google";
