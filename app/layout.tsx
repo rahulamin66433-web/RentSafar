@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: "Rent Safar | Car & Bike Rental in Guwahati",
   description: "Affordable self-drive car and bike rentals in Guwahati.",
-  verification: process.env.GOOGLE_SITE_VERIFICATION ? { google: process.env.GOOGLE_SITE_VERIFICATION } : undefined,
+  verification: process.env.GOOGLE_SITE_VERIFICATION ? { google: google-site-verification: googlee9a4e67a66266d5b.html } : undefined,
 };
 
 export const viewport: Viewport = { themeColor: "#0b1f3a" };
