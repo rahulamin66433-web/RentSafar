@@ -11,13 +11,13 @@ import { SITE, telHref, waHref } from "@/lib/site";
 
 const manrope = Manrope({ subsets: ["latin"], variable: "--font-manrope", display: "swap" });
 
-export const metadata: Metadata = {
-  metadataBase: new URL(SITE.url),
-  title: "Rent Safar | Car & Bike Rental in Guwahati",
-  description: "Affordable self-drive car and bike rentals in Guwahati.",
-  verification:{google:"
-<meta name="google-site-verification" content="MauKbi0K8dULir4GR9ukjJ5OtbnjyAyysBOgURIIkhs" />"
-};
+// export const metadata: Metadata = {
+//   metadataBase: new URL(SITE.url),
+//   title: "Rent Safar | Car & Bike Rental in Guwahati",
+//   description: "Affordable self-drive car and bike rentals in Guwahati.",
+//   verification:{google:"
+// <meta name="google-site-verification" content="MauKbi0K8dULir4GR9ukjJ5OtbnjyAyysBOgURIIkhs" />"
+// };
 
 export const viewport: Viewport = { themeColor: "#0b1f3a" };
 export const revalidate = 60;
