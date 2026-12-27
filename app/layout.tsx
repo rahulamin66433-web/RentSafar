@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   description: "Affordable self-drive car and bike rentals in Guwahati.",
 
   verification: process.env.GOOGLE_SITE_VERIFICATION
-    ? { google: <meta name="google-site-verification" content="MauKbi0K8dULir4GR9ukjJ5OtbnjyAyysBOgURIIkhs" /> }
+    ? { google: process.env.GOOGLE_SITE_VERIFICATION }
     : undefined,
 };
 
